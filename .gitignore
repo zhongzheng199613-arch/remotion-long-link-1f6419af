@@ -1,0 +1,10 @@
+node_modules/
+out/
+reference.mp4
+audio.m4a
+frames/
+detail/
+*.log
+!public/
+!public/audio.m4a
+
